@@ -1,0 +1,6 @@
+{
+  "name": "SpendSmart – Personal Expense Tracker",
+  "description": "A clean, responsive personal finance and expense tracking web application powered by browser LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
